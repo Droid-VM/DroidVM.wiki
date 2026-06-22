@@ -2,7 +2,7 @@
 
 导致问题的config项：`CONFIG_DMA_RESTRICT_POOL`
 
-测试可用的系统：Ubuntu (待补充）
+测试可以正常使用的系统：Ubuntu (待补充）
 
 测试会出现该问题的系统：Alpine, Debian (待补充）
 
