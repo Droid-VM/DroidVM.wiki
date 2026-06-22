@@ -12,7 +12,7 @@
 
    The config item causing the problem: `CONFIG_DMA_RESTRICT_POOL`
 
-   [More information](Problem:-The-virtual-machine's-system-does-not-support-SWIOTLB-Restrict-DMA-Pool.)
+   [More information](Problem%3A-The-virtual-machine's-system-does-not-support-SWIOTLB-Restrict-DMA-Pool.)
 
 3. During startup, the system disconnects and exits, resulting in the stdio logs showing `page fault at 0xXXXX, attempt: -12` and `vcpu hit unknown error: Out of memory (os error 12)`.
 
@@ -22,7 +22,7 @@
 
    Because this module reserves memory (default 2GiB), please disable and stop the module when not in use.
 
-   [More Information](Problem:-An-out‐of‐memory-error-occurred-while-the-virtual-machine-was-running.)
+   [More Information](Problem%3A-An-out-of-memory-error-occurred-while-the-virtual-machine-was-running.)
 
 4. Qualcomm Snapdragon 8 Gen 3 fails to boot
 
@@ -34,7 +34,7 @@
 
    https://github.com/Andy312432/android_kernel_samsung_sm8650_gunyah/commit/b2ffff284b1f8b6cd79c280fb746b27fb6f0cbae
 
-   [More Information] (Problem:-Gunyah-Resource-Manager-refuses-to-start-the-virtual-machine.)
+   [More Information] (Problem%3A-Gunyah-Resource-Manager-refuses-to-start-the-virtual-machine.)
 
 5. When starting Windows, the message "Press any key to boot from CD or DVD" appears.
 
