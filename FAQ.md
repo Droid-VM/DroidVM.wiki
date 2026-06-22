@@ -22,7 +22,7 @@
 
    Because this module reserves memory (default 2GiB), please disable and stop the module when not in use.
 
-   [More Information](Problem%3A-An-out-of-memory-error-occurred-while-the-virtual-machine-was-running%2e)
+   [More Information](Problem%3A-An-out%E2%80%90of%E2%80%90memory-error-occurred-while-the-virtual-machine-was-running%2e)
 
 4. Qualcomm Snapdragon 8 Gen 3 fails to boot
 
